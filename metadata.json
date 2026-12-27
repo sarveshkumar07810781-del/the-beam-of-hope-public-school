@@ -1,0 +1,6 @@
+{
+  "name": "The Beam Of Hope Sr. Sec. School",
+  "description": "Recognized co-educational senior secondary school in Punhana, District Nuh, Haryana (Classes 1st to 12th, HBSE affiliated, UDISE 06200107303).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
